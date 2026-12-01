@@ -2,6 +2,8 @@ dSCM — development Simplified Climate Model
 Release: 1st December 2026
 Focus: ENSO Regime Shift — La Niña Phase
 
+[![DOI](https://zenodo.org/badge/github/1479720507.svg)](https://doi.org/10.5281/zenodo.24733213)
+
 Notice: This project is open source, not peer reviewed, not verified, not for profit, and released strictly for the public good.
 
 ───
