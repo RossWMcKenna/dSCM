@@ -4,11 +4,13 @@ development Simplified Climate Model
 
 Climate Change Analysis
 
-Surface temperatures
+Surface temperature
 
-Ocean temperatures
+Marine temperature
 
-Solid ice mass loss
+SST
+
+Ice mass loss
 
 Surface ice runoff
 
@@ -17,6 +19,8 @@ ENSO
 NAO
 
 AMOC
+
+SPG
 
 [![DOI](https://zenodo.org/badge/github/1479720507.svg)](https://doi.org/10.5281/zenodo.24733213)
 
